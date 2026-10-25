@@ -6,7 +6,7 @@ Maintainer notes: `MAGIC.md`.
 
 ## Provides
 
-`standard/setup.feature-myx.common`, and nothing else. The bare name `os-myx.common` is the maintainer source project in the `myx.common` repo, so this package does not answer to it. Other packages require it as `standard/setup.feature-myx.common`: both OS floors, `setup.feature-mdci`, and the `myx` user projects of mel and mdv.
+`standard/setup.feature-myx.common`, and nothing else. The bare name `os-myx.common` is the maintainer source project in the `myx.common` repo, so this package does not answer to it. Other packages require it as `standard/setup.feature-myx.common`: both OS floors, `setup.machine-mdci`, and the `myx` user projects.
 
 ## Requires
 
