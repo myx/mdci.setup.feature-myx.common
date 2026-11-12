@@ -13,7 +13,7 @@ Maintainer notes. Users read `README.md`. How the packages compose: `../MAGIC.md
 
 - Declaring `image-install:context-variable:OS_PACKAGES:insert:<pkg>` only puts the name in the installer environment. Neither OS floor installs `OS_PACKAGES`.
 - The downloaded script ends with `myx.common lib/installEnsurePackage $OS_PACKAGES`. `setup.machine-mdci`'s `0.prepare` makes the same call. Nothing else in this repo does.
-- So the packages of the FreeBSD floor (`ca_root_nss`, `bash`, `rsync` …), of `setup.feature-monit` (`monit`) and of the l6route profiles reach the host only where one of those two steps runs.
+- So the packages of the FreeBSD floor (`ca_root_nss`, `bash`, `rsync` …) reach the host only where one of those two steps runs. So do the packages of `setup.feature-monit` (`monit`) and of the l6route profiles.
 
 ## A bare FreeBSD host
 
