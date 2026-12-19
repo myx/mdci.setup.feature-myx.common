@@ -3,4 +3,4 @@ Requires:
 Provides: \
 	standard/setup.feature-myx.common \
 	\
-	image-install:exec-update-before:host/install/common-myx.common.txt \
+	image-install:exec-update-before:host/install/common-myx.common.install.txt \
