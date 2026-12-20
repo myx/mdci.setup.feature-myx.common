@@ -16,7 +16,7 @@ Maintainer notes: `MAGIC.md`.
 
 ## What it installs and configures
 
-One install step, `host/install/common-myx.common.txt`. It downloads `install-myx.common.sh` from `github.com/myx/os-myx.common` and runs it. A failed download stops the deploy. That script:
+One install step, `host/install/common-myx.common.install.txt`. It downloads `install-myx.common.sh` from `github.com/myx/os-myx.common` and runs it. A failed download stops the deploy. That script:
 
 - On FreeBSD: `pkg bootstrap`, and `ca_root_nss` when it is missing.
 - Downloads `https://github.com/myx/os-myx.common/archive/master.tar.gz` and installs `/usr/local/bin/myx.common` and `/usr/local/share/myx.common/`, with `rsync` onto an existing install and with `tar` otherwise.
